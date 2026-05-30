@@ -1,0 +1,84 @@
+@font-face {
+  font-family: "vazir";
+   src: url("../fonts/Vazir.eot");
+   src: url("../fonts/Vazir.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/Vazir.woff2") format("woff2"),
+    url("../fonts/Vazir.woff") format("woff"),
+    url("../fonts/Vazir.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+    font-family: "vazirmatn";
+    src: url("../fonts/Vazirmatn.eot");
+    src: url("../fonts/Vazirmatn.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/Vazirmatn.woff2") format("woff2"),
+    url("../fonts/Vazirmatn.woff") format("woff"),
+    url("../fonts/Vazirmatn.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "samim";
+    src: url("../fonts/Samim.eot");
+    src: url("../fonts/Samim.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/Samim.woff2") format("woff2"),
+    url("../fonts/Samim.woff") format("woff"),
+    url("../fonts/Samim.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "yekanBakh-bold";
+    src: url("../fonts/YekanBakh-Bold.eot");
+    src: url("../fonts/YekanBakh-Bold.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/YekanBakh-Bold.woff2") format("woff2"),
+    url("../fonts/YekanBakh-Bold.woff") format("woff"),
+    url("../fonts/YekanBakh-Bold.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "snapp";
+    src: url("../fonts/Snapp.eot");
+    src: url("../fonts/Snapp.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/Snapp.woff2") format("woff2"),
+    url("../fonts/Snapp.woff") format("woff"),
+    url("../fonts/Snapp.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+  font-family: "roboto";
+  src: url("../fonts/Roboto-Regular.eot");
+  src: url("../fonts/Roboto-Regular.eot?#iefix") format("embedded-opentype"),
+    url("../fonts/Roboto-Regular.woff2") format("woff2"),
+    url("../fonts/Roboto-Regular.woff") format("woff"),
+    url("../fonts/Roboto-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.MuiCard-root::-webkit-scrollbar {
+    display: none;
+}
+
+
